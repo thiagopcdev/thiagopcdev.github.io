@@ -316,6 +316,40 @@
             }
         }),
 
+        // dado de vinte lados: o jogo de RPG
+        d20: sampleShape((x) => {
+            const hex = [[100, 14], [174.5, 57], [174.5, 143], [100, 186], [25.5, 143], [25.5, 57]];
+            const tri = [[100, 50], [143, 125], [57, 125]];
+            const line = (a, b) => { x.moveTo(a[0], a[1]); x.lineTo(b[0], b[1]); };
+            x.lineWidth = 5;
+            x.beginPath();
+            hex.forEach((p, i) => line(p, hex[(i + 1) % 6]));
+            tri.forEach((p, i) => line(p, tri[(i + 1) % 3]));
+            x.stroke();
+            x.lineWidth = 3;
+            x.beginPath();
+            line(tri[0], hex[0]); line(tri[0], hex[1]); line(tri[0], hex[5]);
+            line(tri[1], hex[1]); line(tri[1], hex[2]); line(tri[1], hex[3]);
+            line(tri[2], hex[5]); line(tri[2], hex[4]); line(tri[2], hex[3]);
+            x.stroke();
+        }),
+
+        // rede de nós: IA generativa
+        network: sampleShape((x) => {
+            const layers = [
+                [[30, 50], [30, 100], [30, 150]],
+                [[100, 30], [100, 77], [100, 123], [100, 170]],
+                [[170, 70], [170, 130]],
+            ];
+            x.lineWidth = 1.6;
+            x.beginPath();
+            for (let l = 0; l < layers.length - 1; l++) {
+                layers[l].forEach((a) => layers[l + 1].forEach((b) => { x.moveTo(a[0], a[1]); x.lineTo(b[0], b[1]); }));
+            }
+            x.stroke();
+            layers.flat().forEach((p) => { x.beginPath(); x.arc(p[0], p[1], 10, 0, Math.PI * 2); x.fill(); });
+        }),
+
         // espiral: a história continua
         spiral: sortByAngle(generate(() => {
             const t = Math.pow(Math.random(), 0.75);
