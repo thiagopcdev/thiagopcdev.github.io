@@ -98,6 +98,12 @@
        ---------------------------------------------------------------------- */
 
     // números que contam até o valor final quando entram na tela
+    // "anos de estrada" acompanha o calendário: ano atual menos o ano de início
+    $$('[data-since]').forEach((el) => {
+        const years = new Date().getFullYear() - Number(el.dataset.since);
+        if (years > 0) { el.dataset.count = years; el.textContent = years; }
+    });
+
     function countUp(el) {
         const target = Number(el.dataset.count);
         const decimals = Number(el.dataset.decimals || 0);
