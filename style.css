@@ -193,6 +193,22 @@ main { position: relative; z-index: 2; }
 }
 .hud__link:hover { border-color: var(--accent); color: var(--accent); }
 
+.hud__right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.hud__lang {
+    padding: 8px 10px;
+    border-radius: 999px;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: .08em;
+    transition: color .3s;
+}
+.hud__lang:hover { color: var(--accent); }
+.hud__lang b { color: var(--ink); font-weight: 500; }
+
 /* --------------------------------------------------------------------------
    Navegação: grafo de commits
    -------------------------------------------------------------------------- */

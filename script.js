@@ -11,6 +11,24 @@
     const FINE = matchMedia('(hover: hover) and (pointer: fine)').matches;
     const GITHUB_USER = 'thiagopcdev';
 
+    // textos gerados pelo script, no idioma da página (<html lang>)
+    const EN = (root.lang || '').toLowerCase().startsWith('en');
+    const T = EN ? {
+        locale: 'en-US',
+        updated: (when) => `updated ${when}`,
+        allTitle: 'See all repositories',
+        allLine: 'The full history, commit by commit.',
+        failTitle: 'See it on GitHub',
+        failLine: "Couldn't load the list right now, but it's all there, commit by commit.",
+    } : {
+        locale: 'pt-BR',
+        updated: (when) => `atualizado em ${when}`,
+        allTitle: 'Ver todos os repositórios',
+        allLine: 'O histórico completo, commit a commit.',
+        failTitle: 'Veja direto no GitHub',
+        failLine: 'Não consegui carregar a lista agora — mas está tudo lá, commit a commit.',
+    };
+
     const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
     const lerp = (a, b, t) => a + (b - a) * t;
     const smooth = (t) => t * t * (3 - 2 * t);
@@ -723,8 +741,8 @@
         }
         if (repo.stargazers_count) meta.append(el('span', '', `★ ${repo.stargazers_count}`));
         if (repo.pushed_at) {
-            const when = new Intl.DateTimeFormat('pt-BR', { month: 'short', year: 'numeric' }).format(new Date(repo.pushed_at));
-            meta.append(el('span', '', `atualizado em ${when}`));
+            const when = new Intl.DateTimeFormat(T.locale, { month: 'short', year: 'numeric' }).format(new Date(repo.pushed_at));
+            meta.append(el('span', '', T.updated(when)));
         }
 
         a.append(top, el('h3', 'repo__name', repo.name));
@@ -788,9 +806,9 @@
         list.textContent = '';
         if (repos && repos.length) {
             repos.forEach((r, i) => list.append(repoCard(r, i)));
-            list.append(ctaCard(repos.length, 'Ver todos os repositórios', 'O histórico completo, commit a commit.'));
+            list.append(ctaCard(repos.length, T.allTitle, T.allLine));
         } else {
-            list.append(ctaCard(0, 'Veja direto no GitHub', 'Não consegui carregar a lista agora — mas está tudo lá, commit a commit.'));
+            list.append(ctaCard(0, T.failTitle, T.failLine));
         }
         if (window.__spotlight) $$('.repo', list).forEach((card) => window.__spotlight(card, true));
         measure();
