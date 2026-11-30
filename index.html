@@ -1,33 +1,290 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" type="text/css" href="style.css">
-    <title>Thiago Prado de Carvalho</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Thiago Prado de Carvalho — uma história em commits</title>
+    <meta name="description" content="Thiago Prado de Carvalho: de Cachoeira Paulista (SP), dos bancos de dados ao desenvolvimento web. Uma história contada ao rolar a página.">
+    <meta name="theme-color" content="#0c0b09">
+    <meta property="og:title" content="Thiago Prado de Carvalho — uma história em commits">
+    <meta property="og:description" content="Dos bancos de dados ao desenvolvimento web. Role a página para ler a história.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://thiagopcdev.github.io/">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230c0b09'/%3E%3Cpath d='M16 3v26' stroke='%23e8b43c' stroke-width='2.5'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%230c0b09' stroke='%23e8b43c' stroke-width='3'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
+    <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-    
-        <a class="border-links" href="#habilidades">Habilidades que me orgulham</a>
-        <a class="border-links" href="#outras">Outras habilidades</a>
-    
-    <h1 class="border-h1">Thiago Prado de Carvalho</h1>
-    <img class="prof-pic" width = "300px" src="profile.png" alt="Foto do perfil de Thiago Prado de Carvalho">
-    <p class="descrip">Aluno de desenvolvimento Web na Trybe | Tecnólogo em Banco de Dados pela Fatec Cruzeiro - Prof. Waldomiro May.</p>
-    <p id="from" class="descrip"> Brasileiro - Cachoeira Paulista - SP</p>
-    <p><em>Minha vontade de vencer me motiva a sempre querer aprender mais!</em></p>
-    <h4 id="habilidades">Habilidades que me orgulham</h4>
-    <ul>
-            <li class="hab-list">Paciência</li>
-            <li class="hab-list">Dedicação</li>
-            <li class="hab-list">Comprometimento</li>
-        </ul>
-    <h4 id="outras">Outras habilidades</h4>
-    <ul>
-        <li class="hab-list">SQL</li>
-        <li class="hab-list">Git</li>
-        <li class="hab-list">HTML</li>
-    </ul>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-    <a class="buttom" href="https://blog.betrybe.com/" target="_blank">Blog da Trybe</a>
+    <canvas id="cosmos" aria-hidden="true"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="glow" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"></div>
+
+    <header class="hud">
+        <a class="hud__brand" href="#inicio" aria-label="Voltar ao início">thiagopc<span>.dev</span></a>
+        <p class="hud__commit" aria-hidden="true">
+            <span class="hud__node"></span>
+            <span class="hud__count">00/07</span>
+            <span class="hud__msg">init: thiago prado de carvalho</span>
+        </p>
+        <a class="hud__link" href="https://github.com/thiagopcdev" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <nav class="graph" aria-label="Capítulos">
+        <ol>
+            <li><a href="#inicio"><span class="graph__label">Início</span><span class="graph__dot"></span></a></li>
+            <li><a href="#origem"><span class="graph__label">Origem</span><span class="graph__dot"></span></a></li>
+            <li><a href="#base"><span class="graph__label">Base</span><span class="graph__dot"></span></a></li>
+            <li><a href="#web"><span class="graph__label">Web</span><span class="graph__dot"></span></a></li>
+            <li><a href="#lema"><span class="graph__label">Lema</span><span class="graph__dot"></span></a></li>
+            <li><a href="#habilidades"><span class="graph__label">Habilidades</span><span class="graph__dot"></span></a></li>
+            <li><a href="#projetos"><span class="graph__label">Projetos</span><span class="graph__dot"></span></a></li>
+            <li><a href="#contato"><span class="graph__label">Continua</span><span class="graph__dot"></span></a></li>
+        </ol>
+    </nav>
+
+    <main id="conteudo">
+
+        <!-- 00 · INÍCIO -->
+        <section class="pin hero" id="inicio" style="--len:1.75"
+                 data-pin data-scene data-shape="field" data-color="255,240,205" data-alpha="0.75"
+                 data-msg="init: thiago prado de carvalho">
+            <div class="pin__sticky hero__inner">
+                <p class="hero__cmd mono"><span class="prompt">$</span> <span data-type="git log --reverse --format=historia">git log --reverse --format=historia</span></p>
+
+                <h1 class="hero__name" aria-label="Thiago Prado de Carvalho">
+                    <span class="hero__line" style="--dir:-1;--l:0" aria-hidden="true" data-chars>Thiago</span>
+                    <span class="hero__line hero__line--outline" style="--dir:1;--l:1" aria-hidden="true" data-chars>Prado de</span>
+                    <span class="hero__line" style="--dir:-1;--l:2" aria-hidden="true" data-chars>Carvalho</span>
+                </h1>
+
+                <div class="hero__foot">
+                    <p class="hero__lede">Dos bancos de dados ao desenvolvimento web.<br>Uma história contada em commits — <em>um capítulo a cada rolagem.</em></p>
+                    <a class="hero__scroll mono" href="#origem"><span>role para ler</span><i aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 01 · ORIGEM -->
+        <section class="chapter" id="origem"
+                 data-scene data-shape="halo" data-color="232,180,60" data-alpha="0.95"
+                 data-msg="feat(origem): cachoeira paulista, sp">
+            <div class="chapter__text">
+                <p class="kicker mono reveal"><b>01</b> origem</p>
+                <h2 class="title" data-split>Tudo começa em <em>Cachoeira Paulista.</em></h2>
+                <p class="body reveal" style="--i:2">Interior de São Paulo, Vale do Paraíba, Brasil. É de lá que eu venho — e é de lá que esta história parte.</p>
+                <dl class="coords mono reveal" style="--i:3">
+                    <div><dt>lat</dt><dd><span data-count="22.66" data-decimals="2">22.66</span>° S</dd></div>
+                    <div><dt>lon</dt><dd><span data-count="45.01" data-decimals="2">45.01</span>° O</dd></div>
+                    <div><dt>fuso</dt><dd>UTC−3</dd></div>
+                </dl>
+            </div>
+            <div class="stage" data-anchor>
+                <figure class="portrait" data-view>
+                    <img src="profile.webp" width="720" height="720" alt="Retrato de Thiago Prado de Carvalho" loading="lazy" decoding="async">
+                </figure>
+            </div>
+        </section>
+
+        <!-- 02 · BASE -->
+        <section class="pin base" id="base" style="--len:2.3"
+                 data-pin data-scene data-shape="db" data-color="120,200,255" data-alpha="0.95"
+                 data-msg="feat(base): banco de dados">
+            <div class="pin__sticky">
+                <div class="chapter chapter--flip chapter--pinned">
+                    <div class="chapter__text">
+                        <p class="kicker mono reveal"><b>02</b> base</p>
+                        <h2 class="title" data-split>Antes da web, <em>os dados.</em></h2>
+                        <p class="body reveal" style="--i:2">Minha formação começou onde a informação mora: em tabelas, relações e consultas.</p>
+
+                        <div class="term reveal" style="--i:3">
+                            <div class="term__bar" aria-hidden="true"><i></i><i></i><i></i><span>formacao.sql</span></div>
+                            <pre class="term__code" data-typed><span class="k">SELECT</span> titulo, curso, instituicao
+<span class="k">FROM</span>   formacao
+<span class="k">WHERE</span>  aluno <span class="o">=</span> <span class="s">'Thiago'</span>;</pre>
+                            <div class="term__result">
+                                <dl>
+                                    <div><dt>titulo</dt><dd>Tecnólogo</dd></div>
+                                    <div><dt>curso</dt><dd>Banco de Dados</dd></div>
+                                    <div><dt>instituicao</dt><dd>Fatec Cruzeiro — Prof. Waldomiro May</dd></div>
+                                </dl>
+                                <p class="term__meta">1 linha retornada</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stage" data-anchor></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 03 · WEB -->
+        <section class="chapter chapter--tall" id="web"
+                 data-scene data-shape="code" data-color="90,225,160" data-alpha="0.95"
+                 data-msg="feat(web): trybe">
+            <div class="chapter__text">
+                <p class="kicker mono reveal"><b>03</b> web</p>
+                <h2 class="title" data-split>Depois, a virada <em>para a web.</em></h2>
+                <p class="body reveal" style="--i:2">Na Trybe, comecei a transformar lógica em interface. Esta página nasceu ali, de um HTML em branco — e os primeiros commits continuam no histórico, do jeitinho que foram escritos.</p>
+
+                <ol class="log" data-view>
+                    <li class="log__item reveal">
+                        <span class="log__node" aria-hidden="true"></span>
+                        <p class="log__meta mono"><code>a93dcd5</code><time datetime="2021-04-14">14 abr 2021</time></p>
+                        <p class="log__msg">primeiro commit</p>
+                    </li>
+                    <li class="log__item reveal">
+                        <span class="log__node" aria-hidden="true"></span>
+                        <p class="log__meta mono"><code>020a53e</code><time datetime="2021-04-14">14 abr 2021</time></p>
+                        <p class="log__msg">html em branco</p>
+                    </li>
+                    <li class="log__item reveal">
+                        <span class="log__node" aria-hidden="true"></span>
+                        <p class="log__meta mono"><code>e4e0add</code><time datetime="2021-04-14">14 abr 2021</time></p>
+                        <p class="log__msg">Perfil</p>
+                    </li>
+                    <li class="log__item reveal">
+                        <span class="log__node" aria-hidden="true"></span>
+                        <p class="log__meta mono"><code>2d17e69</code><time datetime="2021-04-15">15 abr 2021</time></p>
+                        <p class="log__msg">Adicionado style</p>
+                    </li>
+                    <li class="log__item log__item--head reveal">
+                        <span class="log__node" aria-hidden="true"></span>
+                        <p class="log__meta mono"><code>HEAD</code><span>agora</span></p>
+                        <p class="log__msg">uma história ao rolar a página</p>
+                    </li>
+                </ol>
+            </div>
+            <div class="stage stage--sticky" data-anchor></div>
+        </section>
+
+        <!-- 04 · LEMA -->
+        <section class="pin lema" id="lema" style="--len:2.6"
+                 data-pin data-scene data-shape="rise" data-color="255,150,90" data-alpha="0.45"
+                 data-msg="docs(lema): vontade de vencer">
+            <div class="pin__sticky lema__inner">
+                <div class="stage stage--behind" data-anchor></div>
+                <p class="kicker mono"><b>04</b> o que me move</p>
+                <blockquote class="motto">
+                    <p>
+                        <span class="w" style="--w:0">Minha</span>
+                        <span class="w" style="--w:1">vontade</span>
+                        <span class="w" style="--w:2">de</span>
+                        <span class="w w--hot" style="--w:3">vencer</span>
+                        <span class="w" style="--w:4">me</span>
+                        <span class="w" style="--w:5">motiva</span>
+                        <span class="w" style="--w:6">a</span>
+                        <span class="w" style="--w:7">sempre</span>
+                        <span class="w" style="--w:8">querer</span>
+                        <span class="w w--hot" style="--w:9">aprender</span>
+                        <span class="w w--hot" style="--w:10">mais!</span>
+                    </p>
+                </blockquote>
+                <p class="lema__note mono">— escrito na primeira versão desta página, em 2021. Continua valendo.</p>
+            </div>
+        </section>
+
+        <!-- 05 · HABILIDADES -->
+        <section class="pin skills" id="habilidades"
+                 data-pin data-scene data-shape="lanes" data-color="255,225,150" data-alpha="0.32"
+                 data-msg="feat(skills): o que carrego comigo">
+            <div class="pin__sticky skills__inner">
+                <header class="skills__head">
+                    <p class="kicker mono reveal"><b>05</b> habilidades</p>
+                    <h2 class="title title--sm" data-split>O que carrego <em>comigo.</em></h2>
+                </header>
+
+                <div class="skills__track">
+                    <div class="panel">
+                        <p class="panel__label mono">grupo a</p>
+                        <p class="panel__title">Habilidades que me orgulham</p>
+                    </div>
+                    <article class="card">
+                        <p class="card__idx mono">01</p>
+                        <h3 class="card__name">Paciência</h3>
+                        <p class="card__line">Problema difícil se resolve um passo de cada vez.</p>
+                    </article>
+                    <article class="card">
+                        <p class="card__idx mono">02</p>
+                        <h3 class="card__name">Dedicação</h3>
+                        <p class="card__line">O que eu começo, eu levo até o fim.</p>
+                    </article>
+                    <article class="card">
+                        <p class="card__idx mono">03</p>
+                        <h3 class="card__name">Comprome&shy;timento</h3>
+                        <p class="card__line">Combinado é combinado.</p>
+                    </article>
+                    <div class="panel">
+                        <p class="panel__label mono">grupo b</p>
+                        <p class="panel__title">Outras habilidades</p>
+                    </div>
+                    <article class="card card--tool">
+                        <p class="card__idx mono">04</p>
+                        <h3 class="card__name">SQL</h3>
+                        <p class="card__line">Perguntar aos dados — e entender a resposta.</p>
+                    </article>
+                    <article class="card card--tool">
+                        <p class="card__idx mono">05</p>
+                        <h3 class="card__name">Git</h3>
+                        <p class="card__line">Cada mudança com história, autoria e motivo.</p>
+                    </article>
+                    <article class="card card--tool">
+                        <p class="card__idx mono">06</p>
+                        <h3 class="card__name">HTML</h3>
+                        <p class="card__line">A estrutura que sustenta tudo o que se vê.</p>
+                    </article>
+                    <div class="panel panel--end">
+                        <p class="panel__title">…e aprendendo mais a cada commit.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 06 · PROJETOS -->
+        <section class="projects" id="projetos"
+                 data-scene data-shape="grid" data-color="160,175,255" data-alpha="0.9"
+                 data-msg="feat(projetos): direto do github">
+            <header class="projects__head">
+                <div>
+                    <p class="kicker mono reveal"><b>06</b> projetos</p>
+                    <h2 class="title" data-split>O que estou <em>construindo.</em></h2>
+                    <p class="body reveal" style="--i:2">Lista ao vivo, direto do meu GitHub — atualizada a cada visita.</p>
+                </div>
+                <div class="stage stage--sm" data-anchor></div>
+            </header>
+            <ul class="repos" id="repos" aria-live="polite">
+                <li class="repo repo--skeleton" aria-hidden="true"></li>
+                <li class="repo repo--skeleton" aria-hidden="true"></li>
+                <li class="repo repo--skeleton" aria-hidden="true"></li>
+            </ul>
+            <noscript><p class="body">Veja meus repositórios em <a href="https://github.com/thiagopcdev?tab=repositories">github.com/thiagopcdev</a>.</p></noscript>
+        </section>
+
+        <!-- 07 · CONTINUA -->
+        <section class="finale" id="contato"
+                 data-scene data-shape="spiral" data-color="232,180,60" data-alpha="0.42"
+                 data-msg="chore: a história continua">
+            <div class="stage stage--behind" data-anchor></div>
+            <p class="kicker mono reveal"><b>07</b> próximo capítulo</p>
+            <h2 class="finale__title" data-split>A história <em>continua.</em></h2>
+            <p class="finale__cmd mono reveal" style="--i:2"><span class="prompt">$</span> git commit -m "<span id="next" data-phrases="aprender mais|construir algo novo|o próximo capítulo">aprender mais</span><i class="caret" aria-hidden="true"></i>"</p>
+            <div class="finale__cta reveal" style="--i:3">
+                <a class="btn btn--solid" href="https://github.com/thiagopcdev" target="_blank" rel="noopener"><span>Acompanhe no GitHub</span><span aria-hidden="true">↗</span></a>
+                <a class="btn" href="https://blog.betrybe.com/" target="_blank" rel="noopener"><span>Blog da Trybe</span><span aria-hidden="true">↗</span></a>
+            </div>
+            <footer class="foot mono">
+                <span>© 2026 Thiago Prado de Carvalho</span>
+                <span>HTML, CSS e JavaScript puros — sem frameworks</span>
+                <a href="#inicio">voltar ao topo ↑</a>
+            </footer>
+        </section>
+
+    </main>
+
+    <script src="script.js" defer></script>
 </body>
 </html>
